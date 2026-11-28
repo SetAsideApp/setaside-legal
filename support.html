@@ -3,36 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
   <title>Support — SetAside</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="index.html">SetAside</a>
-      <nav class="nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </span>
+        SetAside
+      </a>
+      <nav class="nav" aria-label="Legal &amp; Support navigation">
         <a href="index.html">Home</a>
-        <a class="active" href="support.html">Support</a>
+        <a class="active" aria-current="page" href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <h1>SetAside Support / Pomoc</h1>
-    <p class="muted">
-      Contact: <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a> •
-      Provider: Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland
-    </p>
-
-    <div class="lang-pills">
-      <a class="pill" href="#en">English</a>
-      <a class="pill" href="#pl">Polski</a>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Help Center &amp; GDPR Requests</span>
+      <h1>SetAside Support / Pomoc</h1>
+      <p class="hero-lead">
+        Contact: <a href="mailto:setasidecontact@gmail.com" style="color: #fff; text-decoration: underline;">setasidecontact@gmail.com</a> •
+        Provider: Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland
+      </p>
+      <div class="lang-pills">
+        <a class="pill" href="#en">English</a>
+        <a class="pill" href="#pl">Polski</a>
+      </div>
     </div>
+  </section>
 
+  <main class="container">
     <section id="en" class="card">
-      <h2>Support (English)</h2>
+      <div class="section-head">
+        <h2>Support (English)</h2>
+        <span class="lang-tag">EN</span>
+      </div>
 
       <h3>Contact &amp; Response Time</h3>
       <p>
@@ -44,6 +57,8 @@
       <p>
         You can permanently delete your SetAside account and all cloud/local data directly in the app: open
         <strong>Settings → Delete Account &amp; All Data</strong>. Active database records are erased immediately.
+      </p>
+      <p class="callout">
         <em>Note: deleting your SetAside account does not automatically cancel an active Apple App Store or Google Play subscription — please cancel it in your store account settings.</em>
       </p>
 
@@ -65,7 +80,10 @@
     </section>
 
     <section id="pl" class="card">
-      <h2>Pomoc (Polski)</h2>
+      <div class="section-head">
+        <h2>Pomoc (Polski)</h2>
+        <span class="lang-tag">PL</span>
+      </div>
 
       <h3>Kontakt i czas odpowiedzi</h3>
       <p>
@@ -77,6 +95,8 @@
       <p>
         Możesz trwale usunąć konto SetAside oraz wszystkie dane w chmurze i na urządzeniu bezpośrednio w aplikacji: otwórz
         <strong>Ustawienia → Usuń konto i wszystkie dane</strong>. Dane w aktywnej bazie są usuwane niezwłocznie.
+      </p>
+      <p class="callout">
         <em>Uwaga: usunięcie konta SetAside nie anuluje automatycznie aktywnej subskrypcji w App Store ani Google Play — anuluj ją w ustawieniach konta sklepu.</em>
       </p>
 
@@ -98,7 +118,11 @@
     </section>
 
     <footer class="footer">
-      <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Service</a>
+      <span>SetAside • Volodymyr Palazanov, Opole, Poland</span>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
     </footer>
   </main>
 </body>

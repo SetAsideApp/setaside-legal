@@ -3,33 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
   <title>Terms of Service — SetAside</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="index.html">SetAside</a>
-      <nav class="nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </span>
+        SetAside
+      </a>
+      <nav class="nav" aria-label="Legal &amp; Support navigation">
         <a href="index.html">Home</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a class="active" href="terms.html">Terms of Service</a>
+        <a class="active" aria-current="page" href="terms.html">Terms of Service</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <h1>Terms of Service — SetAside</h1>
-    <p class="muted">Last updated / Ostatnia aktualizacja: 2026-11-24</p>
-
-    <div class="lang-pills">
-      <a class="pill" href="#en">English Version</a>
-      <a class="pill" href="#pl">Wersja Polska (Regulamin)</a>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Terms &amp; Conditions • Updated 2026-11-24</span>
+      <h1>Terms of Service — SetAside</h1>
+      <p class="hero-lead">
+        Service rules, subscriptions, 14-day EU consumer withdrawal, and responsibilities.
+      </p>
+      <div class="lang-pills">
+        <a class="pill" href="#en">English Version</a>
+        <a class="pill" href="#pl">Wersja Polska (Regulamin)</a>
+      </div>
     </div>
+  </section>
 
+  <main class="container">
     <section id="en" class="card">
-      <h2>English Version</h2>
+      <div class="section-head">
+        <h2>English Version</h2>
+        <span class="lang-tag">EN</span>
+      </div>
 
       <h3>1. Provider</h3>
       <p>
@@ -107,7 +122,10 @@
     </section>
 
     <section id="pl" class="card">
-      <h2>Wersja Polska — Regulamin</h2>
+      <div class="section-head">
+        <h2>Wersja Polska — Regulamin</h2>
+        <span class="lang-tag">PL</span>
+      </div>
 
       <h3>1. Usługodawca</h3>
       <p>
@@ -185,7 +203,11 @@
     </section>
 
     <footer class="footer">
-      <a href="support.html">Support</a> • <a href="privacy.html">Privacy Policy</a>
+      <span>SetAside • Volodymyr Palazanov, Opole, Poland</span>
+      <div class="footer-links">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
     </footer>
   </main>
 </body>
