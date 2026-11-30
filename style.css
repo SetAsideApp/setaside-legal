@@ -1,3 +1,5 @@
+@layer base, components;
+
 :root {
   --bg: #ffffff;
   --surface-subtle: #f6f6f8;
@@ -20,15 +22,26 @@
     --switcher-active-bg: #26262b;
     --switcher-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   }
+
+  accent-color: var(--accent);
 }
 
-* {
-  box-sizing: border-box;
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+  }
 
-html {
-  scroll-behavior: smooth;
-}
+  body,
+  header,
+  nav,
+  main,
+  section,
+  footer,
+  div,
+  a {
+    box-sizing: inherit;
+  }
 
 body {
   margin: 0;
