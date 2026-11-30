@@ -5,39 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — SetAside</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="lang.js"></script>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">SetAside</a>
-      <nav class="nav">
-        <a href="index.html">Home</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
         <a href="support.html">Support</a>
-        <a class="active" href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <h1>Privacy Policy — SetAside</h1>
-    <p class="muted">Last updated / Ostatnia aktualizacja: 2026-11-24</p>
-
-    <div class="lang-pills">
-      <a class="pill" href="#en">English Version</a>
-      <a class="pill" href="#pl">Wersja Polska (RODO)</a>
+    <div class="doc-header">
+      <p class="eyebrow">Legal</p>
+      <h1>Privacy Policy</h1>
+      <div class="doc-meta-row">
+        <span class="muted">Last updated: 2026-11-24</span>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-set-lang="pl" aria-pressed="false">Polski</button>
+        </div>
+      </div>
+      <div class="lang-fallback-links">
+        <a href="#en">English Version</a> · <a href="#pl">Wersja Polska (RODO)</a>
+      </div>
     </div>
 
-    <section id="en" class="card">
-      <h2>English Version</h2>
+    <article id="en" class="prose" data-lang="en">
+      <nav class="toc" aria-label="Contents">
+        <p class="toc-title">Contents</p>
+        <ol>
+          <li><a href="#en-1">Data controller</a></li>
+          <li><a href="#en-2">What data we process &amp; legal basis</a></li>
+          <li><a href="#en-3">Retention</a></li>
+          <li><a href="#en-4">Recipients and processors</a></li>
+          <li><a href="#en-5">Transfers outside the EEA</a></li>
+          <li><a href="#en-6">Security</a></li>
+          <li><a href="#en-7">Your rights</a></li>
+          <li><a href="#en-8">Complaints to the supervisory authority</a></li>
+          <li><a href="#en-9">Providing data</a></li>
+          <li><a href="#en-10">Children</a></li>
+          <li><a href="#en-11">Changes</a></li>
+        </ol>
+      </nav>
 
-      <h3>1. Data controller</h3>
+      <h2 id="en-1">1. Data controller</h2>
       <p>
         Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland. Contact:
         <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>.
       </p>
 
-      <h3>2. What data we process, why, and on what legal basis (Art. 6 GDPR)</h3>
+      <h2 id="en-2">2. What data we process, why, and on what legal basis (Art. 6 GDPR)</h2>
       <ul>
         <li>Account data (email, sign-in method, user ID) — to create and run your account. Basis: performance of a contract (Art. 6(1)(b)).</li>
         <li>Tax/employment profile and payment data (logged salaries, invoices, deadlines, budget expenses, "set aside" status) — to provide the calculations and sync across devices. Basis: performance of a contract (Art. 6(1)(b)).</li>
@@ -48,7 +71,7 @@
       </ul>
       <p>We do not sell your data and do not use it for advertising or for automated decisions with legal effects.</p>
 
-      <h3>3. Retention</h3>
+      <h2 id="en-3">3. Retention</h2>
       <ul>
         <li>Account, tax/employment profile, payment data, deadlines, budget: for as long as your account exists. When you delete your account (Settings → Delete Account &amp; All Data) they are erased immediately from our active database. Encrypted automated infrastructure backups (Supabase) expire on their standard rotation schedule, and RevenueCat subscriber records as well as Apple/Google purchase records remain subject to those providers' retention policies. Deleting your SetAside account does not automatically cancel an active App Store or Google Play subscription — cancel it in your store account settings.</li>
         <li>Pseudonymous diagnostics (if opted in): up to 12 months, then deleted; erased immediately from our active database on account deletion.</li>
@@ -57,7 +80,7 @@
         <li>Local data on your device stays until you reset or uninstall the app.</li>
       </ul>
 
-      <h3>4. Recipients and processors</h3>
+      <h2 id="en-4">4. Recipients and processors</h2>
       <ul>
         <li>Supabase (cloud hosting and PostgreSQL database infrastructure in the EU region).</li>
         <li>Self-hosted crash &amp; diagnostics storage in Supabase (EU region, only when opted in).</li>
@@ -67,44 +90,59 @@
       </ul>
       <p>Processors act on our instructions under data processing agreements.</p>
 
-      <h3>5. Transfers outside the EEA</h3>
+      <h2 id="en-5">5. Transfers outside the EEA</h2>
       <p>
         Some providers (Supabase Inc., Google/Firebase, Apple, RevenueCat) are US-based or may process data in the United States or other countries, even where primary database hosting is in the EU (Frankfurt). Such transfers rely on an EU adequacy decision (e.g. the EU–US Data Privacy Framework for certified providers) or Standard Contractual Clauses (Art. 46 GDPR). Contact us for information about the safeguards.
       </p>
 
-      <h3>6. Security</h3>
+      <h2 id="en-6">6. Security</h2>
       <p>Transport encryption (TLS) and row-level security, so only your account can read your records; administrative access is limited.</p>
 
-      <h3>7. Your rights</h3>
+      <h2 id="en-7">7. Your rights</h2>
       <p>
         You have the right to: access your data; rectify it; erase it; restrict processing; data portability (CSV export in History); object to processing based on legitimate interest; and withdraw consent where processing is based on it (without affecting earlier processing). Use the in-app tools or email <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>. We reply within one month.
       </p>
 
-      <h3>8. Complaints to the supervisory authority</h3>
+      <h2 id="en-8">8. Complaints to the supervisory authority</h2>
       <p>
         You have the right to lodge a complaint with the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych), ul. Stawki 2, 00-193 Warsaw, Poland, email: kancelaria@uodo.gov.pl, if you believe your data is being processed unlawfully.
       </p>
 
-      <h3>9. Providing data</h3>
+      <h2 id="en-9">9. Providing data</h2>
       <p>Providing data is voluntary, but without account and profile data the cloud features cannot work. The app can be used locally without an account.</p>
 
-      <h3>10. Children</h3>
+      <h2 id="en-10">10. Children</h2>
       <p>The service is not intended for persons under 16.</p>
 
-      <h3>11. Changes</h3>
+      <h2 id="en-11">11. Changes</h2>
       <p>We will notify you in the app of material changes to this policy.</p>
-    </section>
+    </article>
 
-    <section id="pl" class="card">
-      <h2>Wersja Polska — Polityka Prywatności (RODO)</h2>
+    <article id="pl" class="prose" data-lang="pl">
+      <nav class="toc" aria-label="Spis treści">
+        <p class="toc-title">Spis treści</p>
+        <ol>
+          <li><a href="#pl-1">Administrator danych</a></li>
+          <li><a href="#pl-2">Jakie dane przetwarzamy i podstawa</a></li>
+          <li><a href="#pl-3">Okres przechowywania</a></li>
+          <li><a href="#pl-4">Odbiorcy i podmioty przetwarzające</a></li>
+          <li><a href="#pl-5">Przekazywanie danych poza EOG</a></li>
+          <li><a href="#pl-6">Bezpieczeństwo</a></li>
+          <li><a href="#pl-7">Twoje prawa</a></li>
+          <li><a href="#pl-8">Skarga do organu nadzorczego</a></li>
+          <li><a href="#pl-9">Dobrowolność podania danych</a></li>
+          <li><a href="#pl-10">Dzieci</a></li>
+          <li><a href="#pl-11">Zmiany</a></li>
+        </ol>
+      </nav>
 
-      <h3>1. Administrator danych</h3>
+      <h2 id="pl-1">1. Administrator danych</h2>
       <p>
         Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland. Kontakt:
         <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>.
       </p>
 
-      <h3>2. Jakie dane przetwarzamy, w jakim celu i na jakiej podstawie (art. 6 RODO)</h3>
+      <h2 id="pl-2">2. Jakie dane przetwarzamy, w jakim celu i na jakiej podstawie (art. 6 RODO)</h2>
       <ul>
         <li>Dane konta (e-mail, metoda logowania, identyfikator) — w celu założenia i prowadzenia konta. Podstawa: wykonanie umowy (art. 6 ust. 1 lit. b).</li>
         <li>Profil podatkowy/zatrudnienia i dane o płatnościach (wypłaty, faktury, terminy, wydatki w budżecie, status "odłożone") — w celu wykonywania obliczeń i synchronizacji między urządzeniami. Podstawa: wykonanie umowy (art. 6 ust. 1 lit. b).</li>
@@ -115,7 +153,7 @@
       </ul>
       <p>Nie sprzedajemy danych, nie używamy ich do reklam ani do zautomatyzowanych decyzji wywołujących skutki prawne.</p>
 
-      <h3>3. Okres przechowywania</h3>
+      <h2 id="pl-3">3. Okres przechowywania</h2>
       <ul>
         <li>Konto, profil podatkowy/zatrudnienia, dane o płatnościach, terminy, budżet: przez czas istnienia konta. Po usunięciu konta (Ustawienia → Usuń konto i wszystkie dane) są niezwłocznie usuwane z naszej aktywnej bazy danych. Automatyczne szyfrowane kopie zapasowe infrastruktury (Supabase) wygasają zgodnie ze standardowym cyklem rotacji, a rekordy subskrybenta w RevenueCat oraz historia zakupów w Apple/Google podlegają politykom retencji tych dostawców. Usunięcie konta SetAside nie anuluje automatycznie aktywnej subskrypcji w App Store ani Google Play — anuluj ją w ustawieniach konta sklepu.</li>
         <li>Pseudonimizowane dane diagnostyczne (w razie wyrażenia zgody): do 12 miesięcy, następnie usuwane; usuwane od razu z aktywnej bazy wraz z kontem.</li>
@@ -124,7 +162,7 @@
         <li>Dane lokalne na urządzeniu: do zresetowania lub odinstalowania aplikacji.</li>
       </ul>
 
-      <h3>4. Odbiorcy i podmioty przetwarzające</h3>
+      <h2 id="pl-4">4. Odbiorcy i podmioty przetwarzające</h2>
       <ul>
         <li>Supabase (hosting w chmurze i baza danych PostgreSQL w regionie UE).</li>
         <li>Własny system logowania błędów w Supabase (region UE, wyłącznie po wyrażeniu zgody).</li>
@@ -134,36 +172,44 @@
       </ul>
       <p>Podmioty przetwarzają dane na nasze polecenie na podstawie umów powierzenia.</p>
 
-      <h3>5. Przekazywanie danych poza EOG</h3>
+      <h2 id="pl-5">5. Przekazywanie danych poza EOG</h2>
       <p>
         Niektórzy dostawcy (Supabase Inc., Google/Firebase, Apple, RevenueCat) mają siedzibę w USA lub mogą przetwarzać dane w USA bądź innych krajach, nawet jeśli główna baza danych jest hostowana w UE (Frankfurt). Przekazanie odbywa się na podstawie decyzji stwierdzającej odpowiedni stopień ochrony (np. EU–US Data Privacy Framework dla certyfikowanych podmiotów) albo standardowych klauzul umownych (art. 46 RODO). Informacje o zabezpieczeniach udostępnimy na żądanie.
       </p>
 
-      <h3>6. Bezpieczeństwo</h3>
+      <h2 id="pl-6">6. Bezpieczeństwo</h2>
       <p>Szyfrowanie transmisji (TLS) i polityki row-level security — tylko Twoje konto ma dostęp do Twoich rekordów; dostęp administracyjny jest ograniczony.</p>
 
-      <h3>7. Twoje prawa</h3>
+      <h2 id="pl-7">7. Twoje prawa</h2>
       <p>
         Masz prawo do: dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia (eksport CSV w Historii), sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie oraz cofnięcia zgody, gdy przetwarzanie się na niej opiera (bez wpływu na zgodność z prawem wcześniejszego przetwarzania). Skorzystasz z nich w aplikacji lub pisząc na <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>. Odpowiadamy w ciągu miesiąca.
       </p>
 
-      <h3>8. Skarga do organu nadzorczego</h3>
+      <h2 id="pl-8">8. Skarga do organu nadzorczego</h2>
       <p>
         Masz prawo wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa, e-mail: kancelaria@uodo.gov.pl, jeśli uważasz, że Twoje dane są przetwarzane niezgodnie z prawem.
       </p>
 
-      <h3>9. Dobrowolność podania danych</h3>
+      <h2 id="pl-9">9. Dobrowolność podania danych</h2>
       <p>Podanie danych jest dobrowolne, lecz bez danych konta i profilu funkcje chmurowe nie będą działać. Z aplikacji można korzystać lokalnie bez konta.</p>
 
-      <h3>10. Dzieci</h3>
+      <h2 id="pl-10">10. Dzieci</h2>
       <p>Usługa nie jest przeznaczona dla osób poniżej 16. roku życia.</p>
 
-      <h3>11. Zmiany</h3>
+      <h2 id="pl-11">11. Zmiany</h2>
       <p>O istotnych zmianach polityki poinformujemy w aplikacji.</p>
-    </section>
+    </article>
 
     <footer class="footer">
-      <a href="support.html">Support</a> • <a href="terms.html">Terms of Service</a>
+      <div>
+        Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland •
+        <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
     </footer>
   </main>
 </body>

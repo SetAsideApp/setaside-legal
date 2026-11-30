@@ -5,100 +5,118 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Support — SetAside</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="lang.js"></script>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">SetAside</a>
-      <nav class="nav">
-        <a href="index.html">Home</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
         <a class="active" href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <h1>SetAside Support / Pomoc</h1>
-    <p class="muted">
-      Contact: <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a> •
-      Provider: Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland
-    </p>
-
-    <div class="lang-pills">
-      <a class="pill" href="#en">English</a>
-      <a class="pill" href="#pl">Polski</a>
+    <div class="doc-header">
+      <p class="eyebrow">Help</p>
+      <h1>SetAside Support</h1>
+      <div class="doc-meta-row">
+        <span class="muted">English &amp; Polish • <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a></span>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-set-lang="pl" aria-pressed="false">Polski</button>
+        </div>
+      </div>
+      <div class="lang-fallback-links">
+        <a href="#en">English</a> · <a href="#pl">Polski</a>
+      </div>
     </div>
 
-    <section id="en" class="card">
-      <h2>Support (English)</h2>
+    <div class="meta-box">
+      <dl>
+        <dt>Contact</dt>
+        <dd><a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a></dd>
+        <dt>Provider</dt>
+        <dd>Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland</dd>
+      </dl>
+    </div>
 
-      <h3>Contact &amp; Response Time</h3>
+    <article id="en" class="prose" data-lang="en">
+      <h2>Contact &amp; Response Time</h2>
       <p>
         Need help with SetAside, billing, or your GDPR rights? Email
         <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>. We reply within 14 days for complaints and within 1 month for data privacy requests (typically within 1–2 business days).
       </p>
 
-      <h3>Account &amp; Data Deletion (GDPR)</h3>
+      <h2>Account &amp; Data Deletion (GDPR)</h2>
       <p>
         You can permanently delete your SetAside account and all cloud/local data directly in the app: open
         <strong>Settings → Delete Account &amp; All Data</strong>. Active database records are erased immediately.
         <em>Note: deleting your SetAside account does not automatically cancel an active Apple App Store or Google Play subscription — please cancel it in your store account settings.</em>
       </p>
 
-      <h3>Subscriptions, Cancellation &amp; 14-Day Refund</h3>
+      <h2>Subscriptions, Cancellation &amp; 14-Day Refund</h2>
       <ul>
         <li>Manage or cancel your subscription anytime in your Apple App Store or Google Play account settings (at least 24 hours before renewal).</li>
         <li>To exercise your 14-day EU consumer right of withdrawal, use Apple's refund portal (<a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>) or Google Play's refund request flow.</li>
       </ul>
 
-      <h3>Data Export (CSV)</h3>
+      <h2>Data Export (CSV)</h2>
       <p>
         Export your payouts and tax breakdown anytime under <strong>History → Export CSV</strong>.
       </p>
 
-      <h3>Diagnostics &amp; Privacy</h3>
+      <h2>Diagnostics &amp; Privacy</h2>
       <p>
         Optional pseudonymous diagnostics and crash logs are <strong>off by default</strong> and never include monetary amounts, company names, or merchant names. You can enable or disable them anytime under <strong>Settings → Pseudonymous diagnostics &amp; crash logs</strong>.
       </p>
-    </section>
+    </article>
 
-    <section id="pl" class="card">
-      <h2>Pomoc (Polski)</h2>
-
-      <h3>Kontakt i czas odpowiedzi</h3>
+    <article id="pl" class="prose" data-lang="pl">
+      <h2>Kontakt i czas odpowiedzi</h2>
       <p>
         Potrzebujesz pomocy z aplikacją SetAside, subskrypcją lub prawami RODO? Napisz na
         <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>. Na reklamacje odpowiadamy w ciągu 14 dni, a na żądania RODO w ciągu miesiąca (zazwyczaj w 1–2 dni robocze).
       </p>
 
-      <h3>Usunięcie konta i danych (RODO)</h3>
+      <h2>Usunięcie konta i danych (RODO)</h2>
       <p>
         Możesz trwale usunąć konto SetAside oraz wszystkie dane w chmurze i na urządzeniu bezpośrednio w aplikacji: otwórz
         <strong>Ustawienia → Usuń konto i wszystkie dane</strong>. Dane w aktywnej bazie są usuwane niezwłocznie.
-        <em>Uwaga: usunięcie konta SetAside nie anuluje automatycznie aktywnej subskrypcji w App Store ani Google Play — anuluj ją w ustawieniach konta sklepu.</em>
+        <em>Uwaga: usunięcie konta SetAside nie anuluje automatycznie aktynej subskrypcji w App Store ani Google Play — anuluj ją w ustawieniach konta sklepu.</em>
       </p>
 
-      <h3>Subskrypcje, anulowanie i zwrot w ciągu 14 dni</h3>
+      <h2>Subskrypcje, anulowanie i zwrot w ciągu 14 dni</h2>
       <ul>
         <li>Zarządzaj subskrypcją lub anuluj ją w dowolnym momencie w ustawieniach konta Apple App Store lub Google Play (co najmniej 24 godziny przed odnowieniem).</li>
         <li>Aby skorzystać z 14-dniowego prawa odstąpienia od umowy, złóż wniosek o zwrot przez portal Apple (<a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>) lub procedurę zwrotu w Google Play.</li>
       </ul>
 
-      <h3>Eksport danych (CSV)</h3>
+      <h2>Eksport danych (CSV)</h2>
       <p>
         Możesz wyeksportować historię wypłat i wyliczeń podatkowych w zakładce <strong>Historia → Eksportuj CSV</strong>.
       </p>
 
-      <h3>Diagnostyka i prywatność</h3>
+      <h2>Diagnostyka i prywatność</h2>
       <p>
         Opcjonalna pseudonimizowana diagnostyka i logi błędów są <strong>domyślnie wyłączone</strong> i nigdy nie zawierają kwot, nazw firm ani nazw sklepów. Możesz je włączyć lub wyłączyć w <strong>Ustawienia → Pseudonimizowana diagnostyka i logi błędów</strong>.
       </p>
-    </section>
+    </article>
 
     <footer class="footer">
-      <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Service</a>
+      <div>
+        Volodymyr Palazanov, Feliksa Nowowiejskiego 17D/19, 45-723 Opole, Poland •
+        <a href="mailto:setasidecontact@gmail.com">setasidecontact@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
     </footer>
   </main>
 </body>
